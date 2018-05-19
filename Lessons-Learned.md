@@ -75,7 +75,8 @@ Tkm2261 used time delta features with multiple lag values (-2,-1,1,2), with vari
 ## Darragh (9th place private LB)
 This team incorporated split seconds into lead times - “this was done by turning the ordering per second, and count of clicks per second, into sub-second time - if there are 100 clicks in a second `16:00:00`, first click gets `16:00:00.00`, second gets `16:00:00.01`, next `16:00:00.02` ... etc. This gave us good lift, around 0.001 early in the competition, but we did not test the lift later to see the drop by leaving it out. “
 
-## Additionally, incorporation of Entropy helped - particularly entropy over time based features like minute. For example, entropy over minutes measured if there is an even spread over minutes or do we have bursts of clicks at certain minute marks.
+## Entropy:
+particularly entropy over time based features like minute. For example, entropy over minutes measured if there is an even spread over minutes or do we have bursts of clicks at certain minute marks.
 
 
 ## CPMP (6th place private LB)
